@@ -1,0 +1,12 @@
+{
+  "name": "syncsimple-api-function",
+  "version": "1.0.0",
+  "description": "Netlify function for SyncSimple API",
+  "main": "api.js",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "serverless-http": "^3.2.0"
+  }
+}
